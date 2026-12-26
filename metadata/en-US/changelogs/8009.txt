@@ -1,0 +1,1 @@
+- Search: fix "Could not get any stream" error on YouTube videos by extracting metadata and subtitles without requiring playable media streams
